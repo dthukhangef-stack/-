@@ -1,0 +1,188 @@
+@import "tailwindcss";
+
+:root,
+[data-uklad-theme="day"] {
+  color-scheme: light;
+  --bg-page: #f2f4ef;
+  --bg-sidebar: #e9ede6;
+  --bg-surface: #fbfcf9;
+  --bg-raised: #ffffff;
+  --bg-subtle: #edf1ea;
+  --bg-hover: #e4eae1;
+  --ink-primary: #1b2a23;
+  --ink-secondary: #43544b;
+  --ink-muted: #64756c;
+  --border-subtle: #d6dfd7;
+  --border-strong: #b8c7bb;
+  --accent: #1f5c4b;
+  --accent-hover: #18493b;
+  --accent-fg: #ffffff;
+  --accent-soft: #dfece6;
+  --accent-ink: #17493b;
+  --warm-soft: #f6eedc;
+  --warm-ink: #6e4e12;
+  --warm-border: #e6d4ad;
+  --danger-soft: #fae8e6;
+  --danger-ink: #962f26;
+}
+
+[data-uklad-theme="evening"] {
+  color-scheme: light;
+  --bg-page: #ece8de;
+  --bg-sidebar: #e3ded2;
+  --bg-surface: #f7f4ec;
+  --bg-raised: #fcfaf5;
+  --bg-subtle: #e9e4d8;
+  --bg-hover: #dfd9ca;
+  --ink-primary: #252d27;
+  --ink-secondary: #4a534b;
+  --ink-muted: #697168;
+  --border-subtle: #d4cfc1;
+  --border-strong: #bab3a1;
+  --accent: #2e5e4e;
+  --accent-hover: #244b3e;
+  --accent-fg: #ffffff;
+  --accent-soft: #dde7df;
+  --accent-ink: #22493c;
+  --warm-soft: #f2e6cf;
+  --warm-ink: #6b4b12;
+  --warm-border: #dfd0b2;
+  --danger-soft: #f5e2df;
+  --danger-ink: #8e322a;
+}
+
+[data-uklad-theme="night"] {
+  color-scheme: dark;
+  --bg-page: #131a17;
+  --bg-sidebar: #17201c;
+  --bg-surface: #1b2621;
+  --bg-raised: #222f29;
+  --bg-subtle: #27362f;
+  --bg-hover: #2e4037;
+  --ink-primary: #e8f0eb;
+  --ink-secondary: #b7c6bd;
+  --ink-muted: #8b9d93;
+  --border-subtle: #2f4038;
+  --border-strong: #42594e;
+  --accent: #7ec2a6;
+  --accent-hover: #93cfb6;
+  --accent-fg: #10241c;
+  --accent-soft: #233b31;
+  --accent-ink: #9fd8c0;
+  --warm-soft: #362f20;
+  --warm-ink: #f2cc7e;
+  --warm-border: #54482f;
+  --danger-soft: #3b2322;
+  --danger-ink: #f59c94;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+  line-height: 1.55;
+  text-rendering: optimizeLegibility;
+}
+
+.uklad-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 1.125rem;
+}
+
+.uklad-raised {
+  background-color: var(--bg-raised);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.95rem;
+}
+
+.uklad-input {
+  background-color: var(--bg-raised);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.85rem;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.uklad-input::placeholder {
+  color: var(--ink-muted);
+}
+
+.uklad-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px var(--accent-soft);
+}
+
+.uklad-btn-primary {
+  background-color: var(--accent);
+  color: var(--accent-fg);
+  border-radius: 0.8rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.uklad-btn-primary:hover:not(:disabled) {
+  background-color: var(--accent-hover);
+}
+
+.uklad-btn-primary:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.uklad-btn-secondary {
+  background-color: var(--bg-raised);
+  color: var(--ink-primary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 0.8rem;
+  font-weight: 500;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.uklad-btn-secondary:hover:not(:disabled) {
+  background-color: var(--bg-hover);
+  border-color: var(--border-strong);
+}
+
+.uklad-badge {
+  background-color: var(--bg-subtle);
+  color: var(--ink-secondary);
+  border: 1px solid var(--border-subtle);
+  border-radius: 9999px;
+}
+
+.uklad-badge-accent {
+  background-color: var(--accent-soft);
+  color: var(--accent-ink);
+  border-radius: 9999px;
+}
+
+.uklad-badge-warm {
+  background-color: var(--warm-soft);
+  color: var(--warm-ink);
+  border: 1px solid var(--warm-border);
+  border-radius: 9999px;
+}
+
+.uklad-badge-danger {
+  background-color: var(--danger-soft);
+  color: var(--danger-ink);
+  border-radius: 9999px;
+}
